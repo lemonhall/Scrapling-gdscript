@@ -65,4 +65,6 @@
 - 每个完成的 slice 都要先验证，再 `commit + push`。
 - 施工中若发现设计偏差，新增 `docs/ecn/ECN-NNNN-*.md` 并同步更新 PRD 与计划。
 
+---
 
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
